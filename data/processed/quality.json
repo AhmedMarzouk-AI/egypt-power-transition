@@ -1,0 +1,238 @@
+{
+  "coverage": [
+    {
+      "table": "ember_generation",
+      "series": "gas",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "other_fossil",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "coal",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "hydro",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "solar",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "wind",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "bioenergy",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "total_generation",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "demand",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "net_imports",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "emissions_mt",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "co2_intensity",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "solar_capacity_gw",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "fossil",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "renewables",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "renewables_share_pct",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "fossil_share_pct",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "ember_generation",
+      "series": "gas_share_pct",
+      "first_year": 1985,
+      "last_year": 2025,
+      "observations": 41,
+      "missing_years": []
+    },
+    {
+      "table": "world_bank",
+      "series": "population",
+      "first_year": 1960,
+      "last_year": 2025,
+      "observations": 66,
+      "missing_years": []
+    },
+    {
+      "table": "world_bank",
+      "series": "electricity_access_pct",
+      "first_year": 1992,
+      "last_year": 2024,
+      "observations": 33,
+      "missing_years": []
+    },
+    {
+      "table": "world_bank",
+      "series": "electricity_use_kwh_per_capita",
+      "first_year": 1990,
+      "last_year": 2024,
+      "observations": 35,
+      "missing_years": []
+    },
+    {
+      "table": "world_bank",
+      "series": "gdp_per_capita_usd",
+      "first_year": 1960,
+      "last_year": 2025,
+      "observations": 66,
+      "missing_years": []
+    },
+    {
+      "table": "world_bank",
+      "series": "renewable_electricity_pct",
+      "first_year": 1990,
+      "last_year": 2021,
+      "observations": 32,
+      "missing_years": []
+    }
+  ],
+  "stale_series": [
+    {
+      "series": "world_bank.electricity_access_pct",
+      "last_year": 2024,
+      "years_behind_ember": 1
+    },
+    {
+      "series": "world_bank.electricity_use_kwh_per_capita",
+      "last_year": 2024,
+      "years_behind_ember": 1
+    },
+    {
+      "series": "world_bank.renewable_electricity_pct",
+      "last_year": 2021,
+      "years_behind_ember": 4
+    }
+  ],
+  "solar_capacity_cross_source": {
+    "overlapping_years": [
+      2000,
+      2025
+    ],
+    "max_abs_difference_gw": 0.005,
+    "mean_difference_gw": -0.001,
+    "latest": {
+      "year": 2025,
+      "ember_gw": 3.27,
+      "owid_gw": 3.267
+    }
+  },
+  "per_capita_cross_source": {
+    "years_compared": [
+      1990,
+      2024
+    ],
+    "latest_year": 2024,
+    "ember_kwh_per_capita": 2039.0,
+    "worldbank_kwh_per_capita": 1555.0,
+    "gap_pct_latest": -23.7,
+    "gap_pct_range": [
+      -23.7,
+      -0.5
+    ]
+  },
+  "raw_manifest_problems": [],
+  "notes": [
+    "Ember revises its yearly release, so a figure built today will not match one built from last year's download. The raw files and their sha256 are recorded in data/raw/manifest.json for that reason.",
+    "World Bank series end at different years: renewable electricity share stops in 2021 while Ember runs to 2025. Any comparison across the two must use the overlapping years only.",
+    "Ember measures generation at the plant; the World Bank measures consumption at the meter. The gap is expected, its size is the interesting part, and neither series is 'wrong'."
+  ]
+}
